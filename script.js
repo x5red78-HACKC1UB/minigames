@@ -42,7 +42,7 @@ case 1:
  } else {
     window.alert("Wrong!");
  }
-
+console.log(randomnumber)
 break;
 
 case 2:
